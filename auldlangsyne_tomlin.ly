@@ -14,16 +14,16 @@
   (crashcymbal  diamond #f 5)
 ))
 
-fluteINotes = \relative c' {
+fluteINotes = \relative c'' {
   \time 3/2
   \tempo "Maestoso" 2 = 66
   \key f \major
-  \partial 4 r4 | R1*6
+  \partial 4 r4 | R1*6 | r8. c16( es[ f as bes] c4 as) f2 | es16([ c bes c] es8 f) f4( es)
 }
 
-fluteIINotes = \relative c' {
+fluteIINotes = \relative c'' {
   \key f \major
-  r4 | R1*6
+  r4 | R1*6 | r8. 
 }
 oboeINotes = \relative c' {
   \key f \major
